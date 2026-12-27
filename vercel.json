@@ -11,6 +11,10 @@
   ],
   "routes": [
     {
+      "src": "/panel",
+      "dest": "/panel.html"
+    },
+    {
       "src": "/marketing",
       "dest": "/marketing.html"
     },
