@@ -96,4 +96,4 @@ search.addEventListener('input',render);dialog.querySelector('#belle-search-clos
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&openButton.getAttribute('aria-expanded')==='true')closeDrawer();if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();actions.querySelector('#belle-search-open').click()}if(e.key==='Tab'&&openButton.getAttribute('aria-expanded')==='true'){const f=[...drawer.querySelectorAll('a,button')].filter(x=>x.getClientRects().length);if(!f.length)return;if(e.shiftKey&&document.activeElement===f[0]){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&document.activeElement===f[f.length-1]){e.preventDefault();f[0].focus()}}});
 render();
 })();
-</script></body></html>
+</script><script src="/campaign-prompt.js" defer></script></body></html>
