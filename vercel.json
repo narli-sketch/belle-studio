@@ -11,6 +11,10 @@
   ],
   "routes": [
     {
+      "src": "/studio-preview(?:\\.html)?",
+      "dest": "/studio-preview.html"
+    },
+    {
       "src": "/precios",
       "dest": "/precios.html"
     },
